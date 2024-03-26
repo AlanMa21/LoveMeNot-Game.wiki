@@ -2,7 +2,7 @@ Welcome to the LoveMeNot-Game wiki!
 
 WIP
 
-# Pages #
+**# Pages #**
 
 # Home
 # Aesthetics
