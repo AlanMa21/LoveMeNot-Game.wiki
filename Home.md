@@ -16,16 +16,16 @@ WIP
 ### Design
 ### File Naming Standards
 ### Game Design
-### 1. Asset List
-### 1. Do’s and Don’ts
-### 1. Game Mechanics
+### - Asset List
+### - Do’s and Don’ts
+### - Game Mechanics
 ### Issue Tracking
 ### Player Character Setup
 ### Post Mortem
 ### Story
-### 1. Characters
-### 1. Props
-### 1. Setting
+### - Characters
+### - Props
+### - Setting
 ### Testing
 ### Turnarounds
 ### Unity Checklist
