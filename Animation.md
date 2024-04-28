@@ -33,14 +33,17 @@ Bread/Unbaked (Main Character)
 * Walk Down
 * Walk Left
 * Walk Right
+
 Karen Fairy (Antagonist)
 * Walk Up
 * Walk Down
 * Walk Left
 * Walk Right
+
 Cherry (Anti-Love Interest)
 * Walk Up
 * Walk Down
 * Walk Left
 * Walk Right
+
 Background
