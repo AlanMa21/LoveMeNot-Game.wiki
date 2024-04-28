@@ -35,7 +35,7 @@ Bread/Unbaked (Main Character) ![Untitled-1](https://github.com/AlanMa21/LoveMeN
 * Walk Left
 * Walk Right
 
-Karen Fairy (Antagonist)
+Karen Fairy (Antagonist) ![Karen-animation](https://github.com/AlanMa21/LoveMeNot-Game/assets/163862398/b854850a-f4e0-4165-84dd-dc804a8c00ea)
 * Walk Up
 * Walk Down
 * Walk Left
