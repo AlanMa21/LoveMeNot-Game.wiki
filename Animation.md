@@ -17,7 +17,7 @@ Using a canvas of 64x64 or 32x32 x the frames of the movement. In this case 3. (
 * Enter Sprite Editor
 * Slice sprites and apply 
 
-## Animation and Animator
+## Animation Tab
 * Open the Animation tab
 * Click the arrow located next to the sprite sheet
 * Drag and drop individual sprite into the animation tab
@@ -26,5 +26,24 @@ Using a canvas of 64x64 or 32x32 x the frames of the movement. In this case 3. (
 
 ![sdad](https://github.com/AlanMa21/LoveMeNot-Game/assets/163862398/961c15f5-bd87-4b66-8d24-b0ea694d8df4)
 
+## Animation Required
 
+* Bread/Unbaked (Main Character)
+ * Walk Up
+ * Walk Down
+ * Walk Left
+ * Walk Right
 
+* Karen Fairy (Antagonist)
+ * Walk Up
+ * Walk Down
+ * Walk Left
+ * Walk Right
+
+* Cherry (Anti-Love Interest)
+ * Walk Up
+ * Walk Down
+ * Walk Left
+ * Walk Right
+
+Background
