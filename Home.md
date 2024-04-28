@@ -6,7 +6,7 @@ Welcome to the Love Me Not wiki!
 ## [[Story]]
 ## [[Core Mechanic]]
 ## [[Animation]]
-## Art
+## [[Art]]
 ### [[Concept]]
 ### [[Final Designs]]
 ### [[Assets]]
