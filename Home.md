@@ -6,12 +6,12 @@ WIP
 
 # Home
 ## [[Story]]
-## Core Mechanic
+## [[Core Mechanic]]
 ## [[Animation]]
 ## Art
-### Concept
-### Final Designs
-### Assets
-## Tech and codes
-## Design
-## Testing
+### [[Concept]]
+### [[Final Designs]]
+### [[Assets]]
+## [[Tech and codes]]
+## [[Design]]
+## [[Testing]]
