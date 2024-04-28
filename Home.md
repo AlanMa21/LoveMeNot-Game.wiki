@@ -6,7 +6,7 @@ WIP
 
 # Home
 ## Aesthetics
-## Animation
+## [[Animation]]
 ## Art Guide
 ## Character Development
 ## Setting and Prop Development
