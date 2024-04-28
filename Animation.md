@@ -48,5 +48,5 @@ Cherry (Anti-Love Interest)
 * Walk Right
 
 Background
-*Sakura Blossom
-*Tree
+* Sakura Blossom
+* Tree
