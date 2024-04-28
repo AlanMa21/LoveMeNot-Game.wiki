@@ -29,21 +29,21 @@ Using a canvas of 64x64 or 32x32 x the frames of the movement. In this case 3. (
 ## Animation Required
 
 * Bread/Unbaked (Main Character)
- * Walk Up
- * Walk Down
- * Walk Left
- * Walk Right
+** Walk Up
+** Walk Down
+** Walk Left
+** Walk Right
 
 * Karen Fairy (Antagonist)
- * Walk Up
- * Walk Down
- * Walk Left
- * Walk Right
+** Walk Up
+** Walk Down
+** Walk Left
+** Walk Right
 
 * Cherry (Anti-Love Interest)
- * Walk Up
- * Walk Down
- * Walk Left
- * Walk Right
+** Walk Up
+** Walk Down
+** Walk Left
+** Walk Right
 
-Background
+* Background
