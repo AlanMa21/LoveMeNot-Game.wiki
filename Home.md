@@ -13,5 +13,5 @@ WIP
 ### [[Final Designs]]
 ### [[Assets]]
 ## [[Tech and codes]]
-## [[Design]]
+## [[Dialouges]]
 ## [[Testing]]
