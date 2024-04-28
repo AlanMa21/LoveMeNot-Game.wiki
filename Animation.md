@@ -14,3 +14,15 @@ Using a canvas of 64x64 or 32x32 x the frames of the movement. In this case 3. (
 * Change filter mode to point (no filter)
 * Change compression to none
 * Apply the changes
+* Enter Sprite Editor
+* Slice sprites and apply 
+
+## Animation and Animator
+* Open the Animator tab
+* Click the arrow located next to the sprite sheet
+* Drag and drop individual sprite into the animator tab
+* Move the sprites to different timing
+* Test animation
+
+![sdad](https://github.com/AlanMa21/LoveMeNot-Game/assets/163862398/961c15f5-bd87-4b66-8d24-b0ea694d8df4)
+
