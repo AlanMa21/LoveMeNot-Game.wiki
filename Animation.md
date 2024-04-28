@@ -28,7 +28,7 @@ Using a canvas of 64x64 or 32x32 x the frames of the movement. In this case 3. (
 
 ## Animation Required
 
-Bread/Unbaked (Main Character) ![Untitled-1](https://github.com/AlanMa21/LoveMeNot-Game/assets/163862398/06e52aff-f0dd-4ad5-8112-8e67267f770c)
+Bread/Unbaked (Main Character) ![Untitled-1](https://github.com/AlanMa21/LoveMeNot-Game/assets/163862398/06e52aff-f0dd-4ad5-8112-8e67267f770c) ![Untitled-2](https://github.com/AlanMa21/LoveMeNot-Game/assets/163862398/ff13b556-3266-4afc-97a0-5597ef561e27)
 
 * Walk Up
 * Walk Down
