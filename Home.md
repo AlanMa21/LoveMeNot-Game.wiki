@@ -1,6 +1,4 @@
-Welcome to the LoveMeNot-Game wiki!
-
-WIP
+Welcome to the Love Me Not wiki!
 
 
 
