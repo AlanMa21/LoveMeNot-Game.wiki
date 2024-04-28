@@ -4,7 +4,7 @@ WIP
 
 
 
-# Home
+# **Home**
 ## [[Story]]
 ## [[Core Mechanic]]
 ## [[Animation]]
