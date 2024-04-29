@@ -4,7 +4,7 @@
 * This game is build using Unity Engine version 2022.1.7f1
 * New unity input system are using for player moments
 * Unity Extension " INK " is used to create the dialogue system.
-* Cinema Camera ("Virtual Camera") for tracking player 
+* Cinemachine ("Virtual Camera") for tracking player 
 
 
 
