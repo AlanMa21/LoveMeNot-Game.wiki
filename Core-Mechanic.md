@@ -1,3 +1,9 @@
-# Core Mechanic
+# Gameplay
 
-The Core Mechanics in this game
+## What Kind of Game
+
+## Movement and Gameplay
+
+## Audience
+
+
