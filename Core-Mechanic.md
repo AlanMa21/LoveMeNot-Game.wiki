@@ -6,7 +6,7 @@ Love Me Not! is a single player anti-dating simulator with puzzle minigames. Lov
 
 ## Gameplay
 
-The gameplay consist of movement, interaction and scripted dialogue. Using WASD to move around using 2D x and y axis. Pressing e Interacts with objects and characters and using the cursor to choose dialogue options. Puzzles also uses the same controls as the main game. Different characters have different "turn offs" which could differ puzzles and dialogue. 
+The gameplay consist of movement, interaction and scripted dialogue. Using WASD to move around using 2D x and y axis. Pressing E Interacts with objects and characters and using the cursor to choose dialogue options. Puzzles also uses the same controls as the main game. Different characters have different "turn offs" which could differ puzzles and dialogue. 
 
 ## Puzzles
 
