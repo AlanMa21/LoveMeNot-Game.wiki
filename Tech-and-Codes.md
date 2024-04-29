@@ -4,8 +4,20 @@
 * This game is build using Unity Engine version 2022.1.7f1
 * New unity input system are using for player moments
 * Unity Extension " INK " is used to create the dialogue system.
+* Cinema Camera for tracking player 
 
-## Player Movements Control
+
+
+## Player
+
+### Player build
+* Rigid Body 2D set to kinematic
+* Box Collider 2D
+* New Unity Player Input
+* Custom Sprite animations
+
+
+### Player Movement
 * Player movements are built using the new unity input system, allowing custom key binds
 * Movements consists of 2D x and Y axis
 * Movement Keys: W,A,S,D
@@ -17,5 +29,24 @@
 * Custom dialogue are easily implemented with a simple drag and drop of the "inkJSON" file 
 * Dialogue will be accompanied with multiple dialogue options for players to choose from
 
+## NPC
+### Build 
+*  Box Collider 2D set as trigger
+*  Custom sprite for each NPC
+*  Different dialogue scenario for each NPC
 
+### Features
+* Most NPC are interactable game objects that are crucial to the story
+* NPC contains a visual Cues, signaling players when they're in range of interactions
+* Different dialogue option will affect the players relationship with each NPC
+
+## Mini Games
+* There are many minigames spread all over the levels
+* Player must complete minigames to procced with the story
+* The story's outcome will be influenced by players success or failure with each minigame
+
+
+ 
 # Codes
+
+## Players code
