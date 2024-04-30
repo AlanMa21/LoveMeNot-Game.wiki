@@ -10,7 +10,7 @@ The gameplay consist of movement, interaction and scripted dialogue. Using WASD 
 
 ## Puzzles
 
-
+Within the game, players are required to complete the various puzzles that occur in the experience in ways of gaining the advantage in many anti-love situations. Puzzles range from interacting with the characters in the game, whether to gain clues or to complete puzzles, others involve the player going around and finding specific objects or details that could help the player fight back against the Anti-Love Interests, and other puzzles just require the player to not get spotted or to hide from their problems, because why should you get involved with others when you can just hide from it all? 
 
 ## Audience
 
