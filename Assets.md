@@ -1,4 +1,5 @@
 # Assets #
+> Ellie
 
 ## Character Sprites ##
 
