@@ -54,3 +54,10 @@ Week Ending - Total wins and losses will be calculated and decide whether the An
 Repeats Monday-Friday each week with a new ALI until the final battle against the Karen Fairy.
 
 Upon beating the Karen Fairy, the game meets its ending with MC surrounded by the one thing he loves most: Bread.
+
+# First Five Minutes
+In the first five minutes of "Love Me Not," players are greeted with an introductory scene that showcases the game's visual novel features. As the game begins, players are introduced to the main characters: MC (who later becomes Bread), the Karen Fairy, and Cherry. Through engaging dialogue and expressive artwork, players get a glimpse into MC's ordinary life as a Japanese student and part-time baker. The story then changes pace as it is disrupted by the arrival of the Karen Fairy, who changes the path of the Player's life within the game, marking the beginning of the transformative curse and problems ahead.
+
+With the curse active and MC now taking on their new cursed form Bread, players are presented with their first obstacle; Cherry. The story will play out and the Players will be required to face against any challenge or puzzle that is thrown their way, resulting in an increase or decrease in anti-love interest's hearts towards Bread. The puzzles are a mix between a quick paced obstacle and memory stratergy puzzles that tes the player's skills. With simple and intuitive controls, players navigate through the puzzle, making choices that will determine the outcome of the scene. Whether they succeed or fail, this initial puzzle serves as a brief glimpse into the gameplay mechanics of "Love Me Not" and sets the stage for the adventure to come.
+
+By immersing players in the narrative from the very beginning and introducing key character types and gameplay elements within the first five minutes, "Love Me Not" aims to captivate players' attention and leave them eager to explore further in a relatively different visual novel experience.
