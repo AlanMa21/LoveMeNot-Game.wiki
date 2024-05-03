@@ -1,20 +1,20 @@
 # Story 
 
 ## Idea
-"Love Me Not" is a visual novel game that goes against its most common genre. Anti-Romance. A male Japanese student is cursed by a Karen Fairy to say yes to anyone who would confess their feelings to him, and with an influx of people attracted to his cursed appearance, he must find a way to keep his single life single-for-life through pixelated puzzles.
+"Love Me Not" is a visual novel x puzzle game that goes against its most common genre; Romance. This Anti-romance game follows the story of an asexual/ aromantic male Japanese student that becomes cursed by a Fairy of societal norms as she believes his choice to remain single to be abnormal and therefore unacceptable. This curse makes it so he cannot decline any proclamations of love that he may receive. With this, an influx of new love interests become attracted to his amplified appeal as a result of the curse. In order to maintain his single life that he treasures so dearly, he must discover the loophole to his curse and work around ever being asked out in the first place through various puzzles.
 
 ## Plot
-MC is a normal, regular student attending his Japanese school and works part-time as a baker. Suddenly, one night, he gets visited by someone called the Karen Fairy. MC is cursed and turned into Bread, a not-so-normal regular student who attracts questionable students in his school with the intention of falling in love. But love is boring, and he doesn't want it. Throughout the game, Bread navigates through various interactions and puzzles to avoid romancing any possible suitors in hopes of living a normal life again. Each day presents new challenges and interactions while each week introduces a new character to avoid romancing. The storyline focuses on character development, relationship dynamics, and the consequences of the curse on Bread's life. Will Bread be able to live his life without falling to the curse, or will he fail?
+Bread, our MC, is an average student, his time mostly spent attending school or working his part-time job as a baker. One night, he gets visited by Karen, a imposing self-righteous fairy that uses her powers to dictate the norms of society. She uses said power to place a curse on Bread, as she finds distaste in his life choices in romance. Not only does the curse give bread a head-to-toe makeover, but it condemns him to accept any and all confessions of love. His peers now taking note of his existence are now throwing themselves at him. Throughout the game, Bread navigates through various interactions and puzzles to avoid romancing any possible suitors in hopes of living a normal life again. Each day presents new challenges and interactions while each week introduces a new character to avoid romancing. The storyline focuses on character development, relationship dynamics, and the consequences of the curse on Bread's life. Will Bread be able to live his life without falling to the curse, or will he fail and find love?
 
 ## Characters
-MC is the character the Player begins to play before getting cursed into Bread at the start of the game. They love all things Bread and bakery-related, not caring too much that they are social outcasts with no friends and never getting a girlfriend. But he is fine with that, but someone else isn't...
+Bread is the playable character in the game. He loves baked goods, with a very special fondness for Bread. He tends to be very uncaring of others opinions towards him, as he prefers a life that is unbothered. Whilst he is comfortable in his being ace, there is someone who doesn't quite agree...
 
-Karen Fairy is, well, a Karen. Always having her wand up her ass, Karen Fairy works as a Society Fairy, putting the pitiful humans back into order and "gifting" them so they won't become outliers. She won't take no for an answer and smells like old lady feet.
+Karen Fairy is, well, a Karen. Always having her wand up her ass, Karen Fairy works as a Society Fairy, putting the pitiful humans back into order and "gifting" them so they won't become outliers. She won't take no for an answer.
 
-Cherry is the first Anti-Love Interest (ALI) to appear in the game, being infatuated with how Bread looks similar to her favourite Manga Love Interest. Her being a mega weeb who loves to make and wear Cosplays that look quite ridiculous in the traditional school setting of Japan, she finds herself edging closer to Bread and wanting to confess on Friday after getting to know him more, though that won't stop her from trying to get closer to him.
+Cherry is the first Anti-Love Interest (ALI) to appear in the game. She is well known for her over-the-top cosplays and is absolutely infatuated with all things anime and manga. So when Bread arrives in class with a brand-new look resembling that of her husbando, she fell for him at first sight. However, her obsessiveness with projecting her fictional husbando onto Bread may be less than the ideal way to start a romance...
 
-## World
-It is set in a world similar to that of real life in Japan, but Fairies exist. And not just the Tooth Fairy, no, multiple types of Fairies who dictate the lives of humans to fit a specific pattern all while staying out of Human ears. A world where Humans aren't the only beings that can dictate their own lives.
+## World ##
+Love Me Not is set in a world similar to ours with a touch of magic that brings about all kinds of joy and sorrow. Fairies, curses and all sorts of phenomena make for a challenging lifestyle for the average human. 
 
 ## The Plan
 The story plan goes as follows:
