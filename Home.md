@@ -9,7 +9,7 @@ Welcome to the Love Me Not wiki!
 ### [[Concept Animations]]
 ## [[Art]]
 ### [[Concept]]
-### [[Assets]]
+### [[Final Assets]]
 ## [[Tech and codes]]
 ## [[Dialouges]]
 ## [[Testing]]
