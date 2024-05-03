@@ -2,10 +2,22 @@
 
 ## Size Guide ##
 
+### Assets ###
+
 - Character sprites 64 x 64 pixels
 - Tiles 32 x 32 pixels
 - furnishings e.g. chairs, tables etc, ?
 > sizing for background assets are still being tested
+
+### Character Sizing ###
+
+![Short_Base](https://github.com/AlanMa21/LoveMeNot-Game/assets/81073181/93bccb75-eab2-4aae-b58e-20e8e2e173bf)
+
+![Medium_Base](https://github.com/AlanMa21/LoveMeNot-Game/assets/81073181/3b1ce010-dd55-4f96-a47c-111e25c54076)
+
+![Tall_Base](https://github.com/AlanMa21/LoveMeNot-Game/assets/81073181/2c8e9706-6928-4577-874a-3e3d09cc90fa)
+
+![Height_Comparisons](https://github.com/AlanMa21/LoveMeNot-Game/assets/81073181/146fd11c-a78d-46e1-9f51-3a8a42fdff38)
 
 ## Standard Style Rules ##
 
