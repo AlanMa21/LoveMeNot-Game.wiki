@@ -11,3 +11,5 @@
 * Early version of the dialogue system was build only using C# Script with no added extensions. This version contains an event system that able to add special effects such as screen shaking once triggered. Although it was cool to have those, making custom dialogues for each NPC and Interactable objects seems to rigid and confusing. There was also a lot of bugs since this method was Originally designed for a 3D, but trying to implemented in a 2D game is quite challenging.
 
 * After the first version was unsuccessful. We used a new Unity extension called " INK " to created the current version of the dialogue system. With INK, Make custom dialogues with options are much faster and easier than the first version. Since its an external software, we are able to create different dialogue files like writing in Microsoft words. Once they are done, we can simply drag and drop each dialogue to its designated game object. One down fall of this system so far  is that the dialogue manager code uses a singleton method of create the functions. This mean having any special effects will be more challenging to implement since there is no event system.
+
+_Written by Alan
