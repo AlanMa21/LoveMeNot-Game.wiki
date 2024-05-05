@@ -17,7 +17,7 @@ Within the game, players are required to complete the various puzzles that occur
 This game is targeted to audience over 16 due to some inappropriate language.
 
 
-# Written by Freya and Zhe
+Written by Freya and Zhe
 
 
 
