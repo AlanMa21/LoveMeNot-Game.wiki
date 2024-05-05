@@ -70,3 +70,5 @@ Side-by-Side Height Comparison
 - Smooth medium-thickness line art
 - more detailed UI will more clearly align with the style of the text box profiles
 - When the main menu/ pause menu pops up, the background will have an overlay cast over it. 
+
+_Written by Ellie
