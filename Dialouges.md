@@ -5,3 +5,5 @@ The story in the game was created using screenwriting programs and websites such
 The dialogue system we use is Inky which was set up by our Tech Lead, requiring a copy-paste from program to program, implementing any choice options and what/who the player can interact with.
 
 Inky is very similar to Visual Studio Code and was easy to pick up along with the simple tutorials of how to use Inky. Inky dialogue can be attached to anything within the game the same way as Scripts do as well.
+
+_Written by Freya
