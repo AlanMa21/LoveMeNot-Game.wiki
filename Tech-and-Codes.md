@@ -52,13 +52,8 @@
 * Different menu option such as a save and load will be implemented in Semester 2
 * Pause button are built within the main game
 
+_Written by Alan
 
-
-
-
-
- 
-# Codes
 
 
 
