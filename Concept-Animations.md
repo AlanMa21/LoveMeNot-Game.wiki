@@ -12,5 +12,7 @@ Sakura Background animation:
 
 ![Sakura-animation-longer](https://github.com/AlanMa21/LoveMeNot-Game/assets/163862398/2b12bd78-d282-418f-993a-66376a561c18)
 
+_Written by Zhe
+
 
 
