@@ -14,7 +14,7 @@ Karen Fairy is, well, a Karen. Always having her wand up her ass, Karen Fairy wo
 Cherry is the first Anti-Love Interest (ALI) to appear in the game. She is well known for her over-the-top cosplays and is absolutely infatuated with all things anime and manga. So when Bread arrives in class with a brand-new look resembling that of her husbando, she fell for him at first sight. However, her obsessiveness with projecting her fictional husbando onto Bread may be less than the ideal way to start a romance...
 
 ## World ##
-Love Me Not is set in a world similar to ours with a touch of magic that brings about all kinds of joy and sorrow. Fairies, curses and all sorts of phenomena make for a challenging lifestyle for the average human. 
+Love Me Not is set in a world similar to ours with a touch of Fairies and magic that brings about all kinds of joy and sorrow. The world is filled with many types of Fairies but the Player is only introduced to the nastiest Fairy of all; a Society Fairy.
 
 ## The Plan
 The story plan goes as follows:
