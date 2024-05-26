@@ -1,13 +1,15 @@
 # Art #
 
+Procreate has been used to make all of the in-game assets.
+
 ## Size Guide ##
 
 ### Assets ###
 
 - Character sprites 64 x 64 pixels
 - Tiles 32 x 32 pixels
-- furnishings e.g. chairs, tables etc, ?
-> sizing for background assets are still being tested
+- furnishings e.g. chairs, tables etc, 32 x 32 pixels
+> Larger items overlap on multiple 32 x 32 squares
 
 ### Character Sizing ###
 
@@ -45,10 +47,9 @@ Side-by-Side Height Comparison
 
 ### Tiles ###
 
-- Saturation should be weaker than that of the characters.
 - texture is more dull as to not strain the players eyes and lose sight of the NPC's and playable character.
-- Must be repeating textures.
-> The rules of tile creation are still being discovered as these assets are still in testing.
+- Highlights, mid-tones and shadows have slight variation in saturation/ tone.
+- Floors and walls are repeating tiles - exception for special tiles i.e. bathroom drain, apartment entryway.
 
 ## Colour Palettes ##
 
@@ -68,6 +69,7 @@ Side-by-Side Height Comparison
 
 - Pixel font text
 - Smooth medium-thickness line art
+- Brush used: Script - using pressure sensitivity for the tapered effect
 - more detailed UI will more clearly align with the style of the text box profiles
 - When the main menu/ pause menu pops up, the background will have an overlay cast over it. 
 
