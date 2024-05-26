@@ -1,7 +1,6 @@
 Welcome to the Love Me Not wiki!
 
-![IMG_7798](https://github.com/AlanMa21/LoveMeNot-Game/assets/163862398/7a4c8422-ef0b-416d-9bf6-87ad7a3bb42e)
-
+![](https://cdn.discordapp.com/attachments/757872075980406874/1244180655428866079/Game_Ready_Title_Screen.png?ex=66542d08&is=6652db88&hm=a3c5c9dae6ae1411ddd09f0ea518a9036852e90bdb8ef36703ddf139c071c5f3&)
 
 # **Home**
 ## [[Story]]
