@@ -54,6 +54,39 @@
 
 _Written by Alan
 
+# **Tech Semester 2**
+
+## New features
+
+### Love Metre
+
+* This new system is implement to change the direction of the game depending on the players decisions.
+* Players can only fill up the bar with certain dialogues and they will not be given hints on which.
+* If the bar is completely filled up, the player will loose the game.
+
+### Save and Load System
+
+* The save and load is the most challenging and crucial aspect of this game.
+* This system is necessary for the Love metre to function with in this game.
+* This system is also built for easy implementation for future features for the game.
+
+### External Ink Function
+
+* External ink function is a system that incorporate C-Sharp code into the ink dialogue system, allowing events to be triggered by dialogues
+* The points system is one of the external features that can be triggered by interaction by dialogue triggers
+
+### Future Development
+
+* Although most the features are functional, they are poorly designed and hard to access. Therefore a major system polish is required for the longevity of this game
+* This game currently lacks quite a bit for interactive gameplay, so implement more variety of minigame will keep things interesting.
+
+
+
+- Written by Alan
+
+
+
+
 
 
 
